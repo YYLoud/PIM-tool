@@ -13,7 +13,7 @@
 
 > ② Chang CB, Lai HY, Hwang SJ, et al. **The updated PIM-Taiwan criteria: a list of potentially inappropriate medications in older people.** *Ther Adv Chronic Dis*. 2019;10:1-21.（2018 年版 PIM-Taiwan 準則）
 
-Beers Criteria 以美國用藥情境制定；PIM-Taiwan 以台灣健保收載品項與本地專家共識制定。PIM-Taiwan 為求臨床易用，未納入謹慎使用、藥物交互作用與腎功能分級等分類，故 Table 3–5 與交互作用警示均來自 Beers 2023。
+Beers Criteria 以美國用藥情境制定；PIM-Taiwan 以台灣健保收載品項與本地專家共識制定。PIM-Taiwan 為求臨床易用，未納入謹慎使用、藥物交互作用與完整腎功能分級，故 Table 3–4 與大多數 Table 5 條目來自 Beers 2023（PIM-Taiwan 另收錄慢性腎臟病 CrCl <30 避免 NSAIDs 條目）。
 
 ## 使用方式
 
@@ -31,9 +31,9 @@ Beers Criteria 以美國用藥情境制定；PIM-Taiwan 以台灣健保收載品
 | Table 2 | 特定疾病／症候群時應避免（心衰、暈厥、譫妄、失智、跌倒、巴金森、潰瘍、尿失禁、BPH、COPD） |
 | Table 3 | 謹慎使用 |
 | Table 4 | 藥物交互作用；含「≥3 種中樞神經作用藥」與抗膽鹼負荷規則 |
-| Table 5 | 腎功能不全時需減量或避免（依 CrCl 分級） |
+| Table 5 | 腎功能不全時需減量或避免（依 CrCl／eGFR 分級） |
 
-收錄約 264 項藥物、108 條準則條目、11 條交互作用規則。
+收錄約 268 項藥物、108 條準則條目、11 條交互作用規則。
 
 ## ⚠ 重要限制
 

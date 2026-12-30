@@ -397,18 +397,21 @@ const DRUGS=[
 {k:'trihexyphenidyl',en:'Trihexyphenidyl',b:['Artane'],zh:['阿丹'],t:['ach']},
 /* --- CNS: antipsychotics --- */
 {k:'aripiprazole',en:'Aripiprazole',b:['Abilify'],zh:['安立復'],t:['ap','cns']},
+{k:'brexpiprazole',en:'Brexpiprazole',b:['Rexulti'],zh:['銳思定'],t:['ap','cns']},
+{k:'cariprazine',en:'Cariprazine',b:['Vraylar'],zh:[],t:['ap','cns']},
 {k:'haloperidol',en:'Haloperidol',b:['Haldol'],zh:['好度'],t:['ap','cns']},
-{k:'olanzapine',en:'Olanzapine',b:['Zyprexa'],zh:['金普薩'],t:['ap','cns','syncope-ap']},
+{k:'olanzapine',en:'Olanzapine',b:['Zyprexa'],zh:['金普薩'],t:['ap','ach','cns','syncope-ap']},
+{k:'pimavanserin',en:'Pimavanserin',b:['Nuplazid'],zh:[],t:['ap','ap-pd-ok','cns']},
 {k:'quetiapine',en:'Quetiapine',b:['Seroquel'],zh:['思樂康'],t:['ap','ap-pd-ok','cns']},
 {k:'risperidone',en:'Risperidone',b:['Risperdal'],zh:['理思必妥'],t:['ap','cns']},
-{k:'chlorpromazine',en:'Chlorpromazine',b:['Wintermin'],zh:['穩他眠'],t:['ap','cns','syncope-ap']},
-{k:'clozapine',en:'Clozapine',b:['Clozaril'],zh:['可致律'],t:['ap','ap-pd-ok','cns']},
+{k:'chlorpromazine',en:'Chlorpromazine',b:['Wintermin'],zh:['穩他眠'],t:['ap','ach','cns','syncope-ap']},
+{k:'clozapine',en:'Clozapine',b:['Clozaril'],zh:['可致律'],t:['ap','ach','ap-pd-ok','cns']},
 {k:'paliperidone',en:'Paliperidone',b:['Invega'],zh:['思維佳'],t:['ap','cns']},
 {k:'lurasidone',en:'Lurasidone',b:['Latuda'],zh:['樂途達'],t:['ap','cns']},
 {k:'ziprasidone',en:'Ziprasidone',b:['Geodon'],zh:[],t:['ap','cns']},
 {k:'prochlorperazine',en:'Prochlorperazine',b:['Novamin'],zh:['諾安命'],t:['pd-antiemetic','ach']},
 /* --- CNS: barbiturates / benzodiazepines / z-drugs --- */
-{k:'butalbital',en:'Butalbital',b:[],zh:[],t:['aed','cns']},
+{k:'butalbital',en:'Butalbital',b:[],zh:[],t:[]},
 {k:'phenobarbital',en:'Phenobarbital',b:['Luminal'],zh:['魯米那'],t:['aed','cns']},
 {k:'primidone',en:'Primidone',b:['Mysoline'],zh:[],t:['aed','cns']},
 {k:'alprazolam',en:'Alprazolam',b:['Xanax'],zh:['贊安諾'],t:['bzd','cns']},
@@ -427,7 +430,7 @@ const DRUGS=[
 {k:'zaleplon',en:'Zaleplon',b:['Sonata','Onsleep'],zh:[],t:['zdrug','cns']},
 {k:'zolpidem',en:'Zolpidem',b:['Stilnox','Zolpi'],zh:['使蒂諾斯'],t:['zdrug','cns']},
 {k:'zopiclone',en:'Zopiclone（台灣常見，等同 Z-drug 類）',b:['Imovane','Genclone'],zh:['宜眠安'],t:['zdrug','cns']},
-{k:'meprobamate',en:'Meprobamate',b:[],zh:[],t:['cns']},
+{k:'meprobamate',en:'Meprobamate',b:[],zh:[],t:[]},
 {k:'ergoloid',en:'Ergoloid mesylates',b:['Hydergine'],zh:[],t:[]},
 /* --- endocrine --- */
 {k:'testosterone',en:'Testosterone',b:['Nebido','Androgel'],zh:['耐必多'],t:[]},
@@ -456,7 +459,7 @@ const DRUGS=[
 {k:'rabeprazole',en:'Rabeprazole',b:['Pariet'],zh:['百抑潰'],t:['ppi']},
 {k:'metoclopramide',en:'Metoclopramide',b:['Primperan'],zh:['腹寧朗'],t:['pd-antiemetic']},
 {k:'atropine',en:'Atropine (oral, 不含眼用)',b:[],zh:[],t:['ach']},
-{k:'clidinium',en:'Clidinium-Chlordiazepoxide',b:['Librax'],zh:[],t:['ach']},
+{k:'clidinium',en:'Clidinium-Chlordiazepoxide',b:['Librax'],zh:[],t:['ach','bzd','cns']},
 {k:'dicyclomine',en:'Dicyclomine',b:['Bentyl'],zh:[],t:['ach']},
 {k:'hyoscyamine',en:'Hyoscyamine',b:['Levsin'],zh:[],t:['ach']},
 {k:'scopolamine',en:'Scopolamine (Hyoscine)',b:['Buscopan'],zh:['補斯可伴'],t:['ach']},
@@ -485,6 +488,7 @@ const DRUGS=[
 {k:'sulindac',en:'Sulindac',b:['Clinoril'],zh:[],t:['nsaid']},
 {k:'celecoxib',en:'Celecoxib',b:['Celebrex'],zh:['希樂葆'],t:['cox2']},
 {k:'etoricoxib',en:'Etoricoxib',b:['Arcoxia'],zh:['萬克適'],t:['cox2']},
+{k:'magnesium_salicylate',en:'Magnesium salicylate',b:[],zh:[],t:['nonacetyl-salicylate']},
 {k:'meperidine',en:'Meperidine (Pethidine)',b:['Demerol'],zh:['配西汀'],t:['opioid','cns']},
 {k:'morphine',en:'Morphine',b:['MST'],zh:['嗎啡'],t:['opioid','cns']},
 {k:'oxycodone',en:'Oxycodone',b:['OxyContin'],zh:[],t:['opioid','cns']},
@@ -535,7 +539,7 @@ const DRUGS=[
 {k:'candesartan',en:'Candesartan',b:['Blopress'],zh:['博脈舒'],t:['ras']},
 {k:'telmisartan',en:'Telmisartan',b:['Micardis'],zh:['必康平'],t:['ras']},
 {k:'sacubitril_valsartan',en:'Sacubitril/Valsartan (ARNI)',b:['Entresto'],zh:['健安心'],t:['ras']},
-{k:'aliskiren',en:'Aliskiren',b:['Rasilez'],zh:[],t:['ras']},
+{k:'aliskiren',en:'Aliskiren',b:['Rasilez'],zh:[],t:['ras','aliskiren']},
 {k:'lithium',en:'Lithium',b:['Calith'],zh:['鋰鹽'],t:['lithium']},
 {k:'theophylline',en:'Theophylline',b:['Xanthium'],zh:['善克喘'],t:['theophylline']},
 {k:'colchicine',en:'Colchicine',b:[],zh:['秋水仙素'],t:[]},
@@ -544,18 +548,18 @@ const DRUGS=[
 /* --- PIM-Taiwan 2018 additional drugs --- */
 {k:'ranitidine',en:'Ranitidine',b:['Zantac'],zh:['善胃得'],t:['h2']},
 {k:'chlorpropamide',en:'Chlorpropamide',b:['Diabinese'],zh:[],t:['su','su-long']},
-{k:'maprotiline',en:'Maprotiline',b:['Ludiomil'],zh:['路滴美'],t:['ach','antidep','cns']},
-{k:'deanxit',en:'Flupentixol/Melitracen（複方）',b:['Deanxit'],zh:['黛安神'],t:['antidep','cns']},
+{k:'maprotiline',en:'Maprotiline',b:['Ludiomil'],zh:['路滴美'],t:['ach','antidep']},
+{k:'deanxit',en:'Flupentixol/Melitracen（複方）',b:['Deanxit'],zh:['黛安神'],t:['antidep']},
 {k:'biperiden',en:'Biperiden',b:['Akineton'],zh:['安易能'],t:['ach']},
 {k:'levomepromazine',en:'Levomepromazine',b:['Nozinan'],zh:[],t:['ap','cns']},
 {k:'fluphenazine',en:'Fluphenazine',b:['Modecate'],zh:[],t:['ap','cns']},
-{k:'perphenazine',en:'Perphenazine',b:['Trilafon'],zh:[],t:['ap','cns']},
-{k:'trifluoperazine',en:'Trifluoperazine',b:['Stelazine'],zh:[],t:['ap','cns']},
-{k:'thioridazine',en:'Thioridazine',b:['Melleril'],zh:[],t:['ap','cns']},
+{k:'perphenazine',en:'Perphenazine',b:['Trilafon'],zh:[],t:['ap','ach','cns']},
+{k:'trifluoperazine',en:'Trifluoperazine',b:['Stelazine'],zh:[],t:['ap','ach','cns']},
+{k:'thioridazine',en:'Thioridazine',b:['Melleril'],zh:[],t:['ap','ach','cns']},
 {k:'flupentixol',en:'Flupentixol',b:['Fluanxol'],zh:[],t:['ap','cns']},
 {k:'chlorprothixene',en:'Chlorprothixene',b:[],zh:[],t:['ap','cns']},
 {k:'pimozide',en:'Pimozide',b:['Orap'],zh:[],t:['ap','cns']},
-{k:'loxapine',en:'Loxapine',b:[],zh:[],t:['ap','cns']},
+{k:'loxapine',en:'Loxapine',b:[],zh:[],t:['ap','ach','cns']},
 {k:'sulpiride',en:'Sulpiride',b:['Dogmatyl'],zh:['脫蒙治'],t:['ap','cns']},
 {k:'amisulpride',en:'Amisulpride',b:['Solian'],zh:['首利安'],t:['ap','cns']},
 {k:'zotepine',en:'Zotepine',b:['Lodopin'],zh:[],t:['ap','cns']},
@@ -836,9 +840,9 @@ const CRITERIA=[
  whyZh:'低血鈉風險高；夜尿有較安全的（含非藥物）治療方式。',
  qe:'Moderate 中',sr:'Strong 強'},
 
-{tb:1,lvl:'avoid',cat:'止痛—非選擇性 NSAIDs',m:[{tag:'nsaid'}],
- rec:'Avoid chronic use unless alternatives ineffective and patient can take a gastroprotective agent; avoid short-term scheduled use combined with steroids, anticoagulants, or antiplatelets without gastroprotection',
- recZh:'避免長期使用，除非替代治療無效且病人可併用胃保護劑（PPI 或 misoprostol）；與類固醇、抗凝血或抗血小板藥短期排程併用時亦同',
+{tb:1,lvl:'avoid',cat:'止痛—非選擇性 NSAIDs',m:[{tag:'nsaid'},{d:['aspirin']}],
+ rec:'Avoid chronic use (including aspirin >325 mg/day) unless alternatives ineffective and patient can take a gastroprotective agent; avoid short-term scheduled use combined with steroids, anticoagulants, or antiplatelets without gastroprotection',
+ recZh:'避免長期使用（含 Aspirin >325 mg/day），除非替代治療無效且病人可併用胃保護劑（PPI 或 misoprostol）；與類固醇、抗凝血或抗血小板藥短期排程併用時亦同',
  why:'GI bleeding/peptic ulcer risk is elevated in those >75 or on steroids/anticoagulants/antiplatelets; ulcer or bleeding occurs in ~1% at 3–6 months and 2–4% at 1 year of treatment. Can also raise blood pressure and injure kidneys; risks are dose-related.',
  whyZh:'>75 歲或併用類固醇／抗凝血／抗血小板者腸胃道出血與消化性潰瘍風險升高（治療 3–6 個月約 1%、1 年約 2–4%）；亦可升高血壓、造成腎損傷；風險與劑量相關。',
  qe:'Moderate 中',sr:'Strong 強'},
@@ -879,7 +883,7 @@ const CRITERIA=[
  recZh:'無症狀心衰者謹慎使用；有症狀心衰者避免（dronedarone、NSAIDs／COX-2、pioglitazone）',
  why:'Fluid retention and HF exacerbation (NSAIDs/COX-2, thiazolidinediones); increased mortality concern (dronedarone).',
  whyZh:'NSAIDs／COX-2 與 TZD 可致體液滯留、加重心衰；dronedarone 有死亡率增加疑慮。',
- qe:'中–高（依藥物而異）',sr:'Strong 強'},
+ qe:'低–高（依藥物而異）',sr:'Strong 強'},
 
 {tb:2,lvl:'disease',cond:'syncope',cat:'暈厥',m:[{tag:'syncope-ap'},{tag:'achei'},{tag:'alpha1'},{tag:'tca3'}],
  rec:'Avoid',recZh:'有暈厥病史者避免使用',
@@ -996,7 +1000,7 @@ const CRITERIA=[
 {tb:5,lvl:'renal',cat:'心血管',m:[{d:['dofetilide']}],thr:60,
  rec:'Reduce dose if CrCl 20–59; avoid if CrCl <20',recZh:'CrCl 20–59：減量；CrCl <20：避免',
  why:'QTc prolongation and torsades de pointes.',whyZh:'QTc 延長與 torsades de pointes。',qe:'Moderate 中',sr:'Strong 強'},
-{tb:5,lvl:'renal',cat:'抗血栓',m:[{d:['edoxaban']}],thr:50,
+{tb:5,lvl:'renal',cat:'抗血栓',m:[{d:['edoxaban']}],thr:50,thrEq:true,maxThr:95,
  rec:'Reduce dose if CrCl 15–50; avoid if CrCl <15 or >95',recZh:'CrCl 15–50：減量；CrCl <15 或 >95：避免',
  why:'Lack of efficacy/safety evidence at extremes of kidney function.',whyZh:'腎功能過低或過高時缺乏療效／安全性證據。',qe:'Moderate 中',sr:'Strong 強'},
 {tb:5,lvl:'renal',cat:'抗血栓',m:[{d:['enoxaparin']}],thr:30,
@@ -1005,7 +1009,7 @@ const CRITERIA=[
 {tb:5,lvl:'renal',cat:'抗血栓',m:[{d:['fondaparinux']}],thr:30,
  rec:'Avoid if CrCl <30',recZh:'CrCl <30：避免',
  why:'Increased bleeding risk.',whyZh:'出血風險增加。',qe:'Moderate 中',sr:'Strong 強'},
-{tb:5,lvl:'renal',cat:'抗血栓',m:[{d:['rivaroxaban']}],thr:50,
+{tb:5,lvl:'renal',cat:'抗血栓',m:[{d:['rivaroxaban']}],thr:50,thrEq:true,
  rec:'Reduce dose if CrCl 15–50 (per indication); avoid if CrCl <15',recZh:'CrCl 15–50：依適應症減量；CrCl <15：避免',
  why:'Limited evidence for CrCl 15–30; no efficacy/safety evidence below 15.',whyZh:'CrCl 15–30 證據有限；<15 缺乏療效／安全性證據。',qe:'Moderate 中',sr:'Strong 強'},
 {tb:5,lvl:'renal',cat:'心血管',m:[{d:['spironolactone']}],thr:30,
@@ -1028,8 +1032,8 @@ const CRITERIA=[
 {tb:5,lvl:'renal',cat:'中樞神經',m:[{d:['levetiracetam']}],thr:80,thrEq:true,
  rec:'Reduce dose if CrCl ≤80',recZh:'CrCl ≤80：減量',
  why:'CNS adverse effects.',whyZh:'中樞神經不良反應。',qe:'Moderate 中',sr:'Strong 強'},
-{tb:5,lvl:'renal',cat:'止痛',m:[{tag:'nsaid'},{tag:'cox2'}],thr:30,
- rec:'Avoid if CrCl <30 (oral & parenteral, non-selective and COX-2)',recZh:'CrCl <30：避免（口服與注射、非選擇性與 COX-2 皆同）',
+{tb:5,lvl:'renal',cat:'止痛',m:[{tag:'nsaid'},{tag:'cox2'},{tag:'nonacetyl-salicylate'}],thr:30,
+ rec:'Avoid if CrCl <30 (oral & parenteral, non-selective, COX-2, and nonacetylated salicylates)',recZh:'CrCl <30：避免（口服與注射、非選擇性、COX-2 及非乙醯化水楊酸鹽皆同）',
  why:'May increase risk of acute kidney injury and further decline of kidney function.',whyZh:'可能增加急性腎損傷與腎功能持續惡化之風險。',qe:'Moderate 中',sr:'Strong 強'},
 {tb:5,lvl:'renal',cat:'中樞神經',m:[{d:['pregabalin']}],thr:60,
  rec:'Reduce dose if CrCl <60',recZh:'CrCl <60：減量',
@@ -1140,7 +1144,7 @@ const CRITERIA=[
  why:'Increased risk of cerebrovascular accident (stroke) and greater rate of cognitive decline and mortality in persons with dementia.',
  whyZh:'增加腦血管事件（中風）風險；失智者認知退化較快、死亡率較高。',
  alt:'失智／譫妄之行為症狀以非藥物介入為先；除非已失敗或不可行且病人有重大自傷／傷人之虞。'},
-{src:'tw',tb:1,lvl:'avoid',tlabel:'PIM-TW 表1 · 一般避免',cat:'神經—苯二氮平',m:[{tag:'bzd'}],
+{src:'tw',tb:1,lvl:'avoid',tlabel:'PIM-TW 表1 · 一般避免',cat:'神經—苯二氮平',m:[{d:['clonazepam','diazepam','medazepam','oxazepam','lorazepam','bromazepam','clobazam','prazepam','alprazolam','nordazepam','fludiazepam','oxazolam','flurazepam','nitrazepam','flunitrazepam','estazolam','triazolam','midazolam','brotizolam']}],
  rec:'Avoid as possible; low-dose and short-term use as needed',recZh:'盡量避免；必要時以低劑量、短期使用',
  why:'Increased risk of cognitive impairment, confusion, falls, fractures, and motor vehicle accidents.',
  whyZh:'增加認知障礙、意識混亂、跌倒、骨折與車禍風險。',
@@ -1175,7 +1179,7 @@ const CRITERIA=[
  rec:'Avoid',recZh:'譫妄、失智或認知障礙者避免：強抗膽鹼藥物、抗精神病藥',
  why:'Potential to induce or worsen delirium. Avoid antipsychotics for behavioral problems unless nonpharmacological options have failed or are not possible and the older adult is threatening substantial harm.',
  whyZh:'可誘發或加重譫妄。行為症狀應先採非藥物介入；僅於失敗或不可行且有重大自傷／傷人之虞時使用抗精神病藥。'},
-{src:'tw',tb:2,lvl:'disease',tlabel:'PIM-TW 表2 · 疾病相關',cond:'falls',cat:'跌倒／骨折病史',m:[{tag:'ap'},{tag:'bzd'},{tag:'zdrug'}],
+{src:'tw',tb:2,lvl:'disease',tlabel:'PIM-TW 表2 · 疾病相關',cond:'falls',cat:'跌倒／骨折病史',m:[{tag:'ap'},{d:['clonazepam','diazepam','chlordiazepoxide','medazepam','oxazepam','lorazepam','bromazepam','clobazam','prazepam','alprazolam','nordazepam','fludiazepam','oxazolam','flurazepam','nitrazepam','flunitrazepam','estazolam','triazolam','midazolam','brotizolam']},{tag:'zdrug'}],
  rec:'Avoid',recZh:'跌倒或骨折病史者避免：抗精神病藥、苯二氮平、非苯二氮平安眠藥',
  why:'May cause ataxia, impaired psychomotor function, additional falls; shorter-acting benzodiazepines are not safer than long-acting ones. If one must be used, reduce other CNS-active medications and implement fall-risk strategies.',
  whyZh:'可致運動失調、精神運動功能受損與再次跌倒；短效 BZD 並不比長效安全。若必須使用，應減少其他增加跌倒風險之中樞神經作用藥物並落實防跌措施。'},
@@ -1207,7 +1211,7 @@ const CRITERIA=[
    A/B: {tags:[...]} or {d:[...]}; both sides must match distinct drugs
 ========================================================= */
 const DDI=[
-{name:'RAS 抑制劑 × RAS 抑制劑／保鉀利尿劑',A:{tags:['ras','ksparing']},B:{tags:['ras','ksparing']},samePool:true,condNote:'ckd3',
+{name:'RAS 抑制劑 × RAS 抑制劑／保鉀利尿劑',A:{tags:['ras']},B:{tags:['ras','ksparing']},condNote:'ckd3',
  rec:'Avoid routine concurrent use of ≥2 RAS inhibitors, or a RAS inhibitor + potassium-sparing diuretic, in CKD ≥3a',
  recZh:'CKD ≥3a 期病人避免常規併用兩種以上 RAS 抑制劑、或 RAS 抑制劑＋保鉀利尿劑',
  why:'Increased hyperkalemia risk.',whyZh:'高血鉀風險增加。',qe:'Moderate 中',sr:'Strong 強'},
@@ -1222,7 +1226,7 @@ const DDI=[
  rec:'Avoid; minimize the number of anticholinergic drugs',recZh:'避免併用，將抗膽鹼藥物數量降到最低',
  why:'Multiple anticholinergics increase risk of cognitive decline, delirium, and falls or fractures.',
  whyZh:'多重抗膽鹼藥物增加認知退化、譫妄與跌倒／骨折風險。',qe:'Moderate 中',sr:'Strong 強'},
-{name:'Lithium × ACEI／ARB／ARNI',A:{d:['lithium']},B:{tags:['ras']},
+{name:'Lithium × ACEI／ARB／ARNI',A:{d:['lithium']},B:{tags:['ras'],not:'aliskiren'},
  rec:'Avoid; monitor lithium concentrations',recZh:'避免併用；若併用需監測鋰鹽濃度',
  why:'Increased lithium toxicity risk.',whyZh:'鋰中毒風險增加。',qe:'Moderate 中',sr:'Strong 強'},
 {name:'Lithium × 環利尿劑',A:{d:['lithium']},B:{tags:['loop']},
@@ -1275,8 +1279,12 @@ const condLabel=k=>{const c=CONDS.find(x=>x.k===k);return c?`${c.zh} ${c.en}`:k}
 const condLabelMulti=c=>(Array.isArray(c.cond)?c.cond:[c.cond]).map(condLabel).join('／');
 const SRCB={ags:'2023 AGS Beers',tw:'PIM-Taiwan 2018'};
 const SRC={ags:true,tw:true};
+const isCns=d=>CNS_TAGS.some(t=>hasTag(d,t));
 let lastPick=null;
 function toggleSrc(s){
+  if(SRC[s]&&Object.values(SRC).filter(Boolean).length<=1){
+    toast('至少須啟用一套篩檢準則');return;
+  }
   SRC[s]=!SRC[s];
   document.querySelectorAll('.src-'+s).forEach(b=>{
     b.classList.toggle('on',SRC[s]);
@@ -1305,6 +1313,7 @@ function ddiCard(r,aD,bD){
   return `<div class="card lvl-ddi"><div class="spine"></div><div class="cbody">
     <div class="badges"><span class="tbadge">${TBL[4]}</span>
       ${r.sex?`<span class="condbadge" style="background:var(--ddi-bg);color:var(--ddi)">限${r.sex==='F'?'女性':'男性'} ${r.sex}-only</span>`:''}
+      ${r.condNote==='ckd3'?`<span class="condbadge" style="background:var(--ddi-bg);color:var(--ddi)">適用：CKD ≥3a 期（或 CrCl &lt;60）</span>`:''}
       <span style="font-size:.74rem;color:var(--ink-soft)">${esc(r.name)}</span></div>
     <div class="rec">${esc(aD)} ✕ ${esc(bD)}</div>
     <div class="rec">${esc(r.rec)}</div>
@@ -1331,13 +1340,17 @@ $('qInput').addEventListener('keydown',e=>{if(e.key==='Enter')doQuickSearch()});
 function doQuickSearch(){
   const hits=searchDrugs($('qInput').value);
   if(!hits.length){
-    $('qResults').innerHTML=`<div class="empty">查無符合「${esc($('qInput').value)}」的藥物。<br>請改用英文學名或台灣常見商品名；亦可能此藥不在 2023 Beers Criteria 名單中（不在名單≠安全，仍需臨床判斷）。</div>`;
+    $('qResults').innerHTML=`<div class="empty">查無符合「${esc($('qInput').value)}」的藥物。<br>請改用英文學名或台灣常見商品名；亦可能此藥不在所選準則（${esc(activeSrcLabel())}）名單中（不在名單≠安全，仍需臨床判斷）。</div>`;
     if($('qExportBar'))$('qExportBar').style.display='none';lastQuick=null;
     return;
   }
   if(hits.length===1){pickDrug(hits[0].k);return}
   $('qResults').innerHTML=`<div class="empty">找到多個可能的藥物，請從上方建議中點選。</div>`;
   if($('qExportBar'))$('qExportBar').style.display='none';lastQuick=null;
+}
+function sideLabel(side){
+  if(side.d)return side.d.map(k2=>{const dd=DRUGS.find(x=>x.k===k2);return dd?dd.en:k2}).join('／');
+  return (side.tags||[]).map(t=>t==='ras'&&side.not==='aliskiren'?'ACEI/ARB/ARNI':tagName(t)).join('／');
 }
 function pickDrug(k){
   const d=DRUGS.find(x=>x.k===k);
@@ -1347,15 +1360,12 @@ function pickDrug(k){
   const crits=CRITERIA.filter(c=>SRC[c.src||'ags']&&critMatches(c,d));
   const t1=crits.filter(c=>c.tb===1), t3=crits.filter(c=>c.tb===3),
         t2=crits.filter(c=>c.tb===2), t5=crits.filter(c=>c.tb===5);
-  const ddis=SRC.ags?DDI.filter(r=>{
-    const inA=matchOne(d,r.A)||(r.samePool&&matchOne(d,r.B));
-    const inB=matchOne(d,r.B)||(r.samePool&&matchOne(d,r.A));
-    return inA||inB;
-  }):[];
+  const ddis=SRC.ags?DDI.filter(r=>matchOne(d,r.A)||matchOne(d,r.B)):[];
+  const hasCns=SRC.ags&&isCns(d);
   let html=`<div class="drughead"><span class="gname">${esc(d.en)}</span>
     ${d.b.length||d.zh.length?`<span class="alias">${esc([...d.b,...d.zh].join('、'))}</span>`:''}</div>`;
-  if(!crits.length&&!ddis.length){
-    html+=`<div class="notfound">✓ 此藥未列入 2023 AGS Beers Criteria 各表。<br>This drug is not listed in the 2023 criteria tables. 不代表絕對安全，仍應依臨床情境評估（含腎功能、交互作用與抗膽鹼負荷）。</div>`;
+  if(!crits.length&&!ddis.length&&!hasCns){
+    html+=`<div class="notfound">✓ 此藥未列入所選準則（${esc(activeSrcLabel())}）各表。<br>This drug is not listed in the selected criteria tables. 不代表絕對安全，仍應依臨床情境評估（含腎功能、交互作用與抗膽鹼負荷）。</div>`;
   }else{
     if(t1.length)html+=`<div class="section-label">一般建議 General</div>`+t1.map(c=>card(c)).join('');
     if(t3.length)html+=`<div class="section-label">謹慎使用 Use with caution</div>`+t3.map(c=>card(c)).join('');
@@ -1365,11 +1375,9 @@ function pickDrug(k){
       ddis.map(r=>{
         const self=matchOne(d,r.A)?'A':'B';
         const otherSide=self==='A'?r.B:r.A;
-        const otherLabel=otherSide.d?otherSide.d.map(k2=>{const dd=DRUGS.find(x=>x.k===k2);return dd?dd.en:k2}).join('／'):
-          (otherSide.tags||[]).map(tagName).join('／');
-        return ddiCard(r,d.en,otherLabel);
+        return ddiCard(r,d.en,sideLabel(otherSide));
       }).join('');
-    if(SRC.ags&&(hasTag(d,'cns')||CNS_TAGS.some(t=>hasTag(d,t)))){
+    if(hasCns){
       html+=`<div class="card lvl-ddi"><div class="spine"></div><div class="cbody">
         <div class="badges"><span class="tbadge">${TBL[4]}</span><span style="font-size:.74rem;color:var(--ink-soft)">CNS 多重用藥規則</span></div>
         <div class="rec">Counts toward the “≥3 CNS-active drugs” rule</div>
@@ -1389,11 +1397,17 @@ function tagName(t){
 
 /* ================= ASSESSMENT ================= */
 let sex='F', list=[];
-function setSex(s){sex=s;$('sexF').classList.toggle('on',s==='F');$('sexM').classList.toggle('on',s==='M');renderConds()}
+function setSex(s){
+  sex=s;$('sexF').classList.toggle('on',s==='F');$('sexM').classList.toggle('on',s==='M');
+  renderConds();
+  if($('cgOut').style.display==='block'&&+$('pAge').value&&+$('pWt').value&&+$('pScr').value)calcCG();
+}
 function renderConds(){
+  const prev=new Set(CONDS.filter(c=>{const el=$('cond_'+c.k);return el&&el.checked}).map(c=>c.k));
   $('condBox').innerHTML=CONDS.map(c=>{
     const dis=c.sex&&c.sex!==sex;
-    return `<label style="${dis?'opacity:.4':''}"><input type="checkbox" id="cond_${c.k}" ${dis?'disabled':''}>
+    const chk=!dis&&prev.has(c.k);
+    return `<label style="${dis?'opacity:.4':''}"><input type="checkbox" id="cond_${c.k}" ${dis?'disabled':''} ${chk?'checked':''}>
       <span>${esc(c.zh)}<br><span class="sx">${esc(c.en)}</span></span></label>`;
   }).join('');
 }
@@ -1405,7 +1419,7 @@ function calcCG(){
   crcl=Math.round(crcl*10)/10;
   $('pCrcl').value=Math.round(crcl);
   $('cgOut').style.display='block';
-  $('cgOut').innerHTML=`Cockcroft–Gault 估算：<b>CrCl ≈ ${crcl} mL/min</b>（已自動帶入上方欄位，可手動修改）`;
+  $('cgOut').innerHTML=`Cockcroft–Gault 估算（${sex==='F'?'女':'男'}）：<b>CrCl ≈ ${crcl} mL/min</b>（已自動帶入上方欄位，可手動修改）`;
 }
 $('aInput').addEventListener('input',()=>{
   const hits=searchDrugs($('aInput').value);
@@ -1417,12 +1431,22 @@ $('aInput').addEventListener('input',()=>{
 $('aInput').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();addDrugFromInput()}});
 document.addEventListener('click',e=>{if(!e.target.closest('.druginput'))$('aDrop').style.display='none'});
 function addDrugFromInput(){
-  const hits=searchDrugs($('aInput').value);
-  if(hits.length){addDrug(hits[0].k)}
-  else if($('aInput').value.trim()){
-    list.push({k:null,raw:$('aInput').value.trim()});
-    $('aInput').value='';$('aDrop').style.display='none';renderList();
+  const raw=$('aInput').value.trim();
+  if(!raw)return;
+  const q=norm(raw);
+  const hits=searchDrugs(raw);
+  const exact=hits.find(d=>norm(d.en)===q||norm(d.k)===q||d.b.some(b=>norm(b)===q)||d.zh.some(z=>norm(z)===q));
+  if(exact){addDrug(exact.k);return}
+  if(hits.length===1){addDrug(hits[0].k);return}
+  if(hits.length>1){
+    const dd=$('aDrop');
+    dd.style.display='block';
+    dd.innerHTML=hits.map(d=>`<div onclick="addDrug('${d.k}')">${esc(d.en)}${d.b.length||d.zh.length?` <span class="sub">${esc([...d.b,...d.zh].join('、'))}</span>`:''}</div>`).join('');
+    toast('找到多個符合藥物，請從下拉清單點選');
+    return;
   }
+  if(!list.some(x=>!x.k&&x.raw.toLowerCase()===raw.toLowerCase()))list.push({k:null,raw});
+  $('aInput').value='';$('aDrop').style.display='none';renderList();
 }
 function addDrug(k){
   if(!list.some(x=>x.k===k))list.push({k});
@@ -1464,9 +1488,15 @@ function runAssess(){
         if(!ok)return;
       }
       if(c.tb===5){
-        if(crcl==null){hits.push({c,note:'未輸入 CrCl — 請確認腎功能後對照此建議'});counts.renal++;return}
+        if(crcl==null){
+          const uLabel=c.unit==='eGFR'?'eGFR（非 CrCl）':'CrCl';
+          hits.push({c,note:`未輸入 ${uLabel} — 請確認腎功能後對照此建議`});counts.renal++;return;
+        }
         const below=c.thrEq?crcl<=c.thr:crcl<c.thr;
-        if(!below)return;
+        const above=c.maxThr!=null&&crcl>c.maxThr;
+        if(!below&&!above)return;
+        if(c.unit==='eGFR'){hits.push({c,note:'此藥以 eGFR（非 CrCl）為基準，請確認病人 eGFR'});counts.renal++;return}
+        if(above){hits.push({c,note:`CrCl ${crcl} > ${c.maxThr} mL/min — 腎功能過高時應避免`});counts.renal++;return}
       }
       hits.push({c});
       counts[c.lvl]++;
@@ -1477,13 +1507,14 @@ function runAssess(){
   /* DDI pairwise (AGS Table 4 only) */
   let ddiHtml='';
   let ddiRecords=[];
+  const hasCkd3=conds.includes('ckd3')||(crcl!=null&&crcl<60);
   if(SRC.ags)DDI.forEach(r=>{
     if(r.sex&&r.sex!==sex)return;
+    if(r.condNote==='ckd3'&&!hasCkd3)return;
     for(let i=0;i<drugs.length;i++)for(let j=0;j<drugs.length;j++){
       if(i===j)continue;
       if(r.samePool){ if(j<=i)continue;
         if(matchOne(drugs[i],r.A)&&matchOne(drugs[j],r.B)){
-          if(r.condNote==='ckd3'&&!conds.includes('ckd3'))continue;
           ddiHtml+=ddiCard(r,drugs[i].en,drugs[j].en);counts.ddi++;
           ddiRecords.push({r,a:drugs[i].en,b:drugs[j].en});}
       }else{
@@ -1495,8 +1526,8 @@ function runAssess(){
     }
   });
   /* anticholinergic burden & CNS≥3 */
-  const achDrugs=drugs.filter(d=>hasTag(d,'ach'));
-  const cnsDrugs=drugs.filter(d=>CNS_TAGS.some(t=>hasTag(d,t)));
+  const achDrugs=SRC.ags?drugs.filter(d=>hasTag(d,'ach')):[];
+  const cnsDrugs=SRC.ags?drugs.filter(isCns):[];
   if(SRC.ags&&cnsDrugs.length>=3){
     counts.ddi++;
     ddiHtml+=`<div class="card lvl-ddi"><div class="spine"></div><div class="cbody">
@@ -1517,12 +1548,12 @@ function runAssess(){
     <span class="sumchip s-renal"><span class="n">${counts.renal}</span>腎功能</span>
     <span class="sumchip s-ddi"><span class="n">${counts.ddi}</span>交互作用</span>
   </div>`;
-  if(achDrugs.length>=2)html+=`<div class="notfound" style="background:var(--ddi-bg);border-color:#d8cdf0;color:var(--ddi)">抗膽鹼負荷提醒：清單中有 ${achDrugs.length} 種強抗膽鹼藥（${esc(achDrugs.map(d=>d.en).join('、'))}），請於用藥整合時優先檢視。</div>`;
+  if(SRC.ags&&achDrugs.length>=2)html+=`<div class="notfound" style="background:var(--ddi-bg);border-color:#d8cdf0;color:var(--ddi)">抗膽鹼負荷提醒：清單中有 ${achDrugs.length} 種強抗膽鹼藥（${esc(achDrugs.map(d=>d.en).join('、'))}），請於用藥整合時優先檢視。</div>`;
   perDrug.forEach(({d,hits})=>{
     html+=`<div class="drughead"><span class="gname">${esc(d.en)}</span>
       ${d.b.length||d.zh.length?`<span class="alias">${esc([...d.b,...d.zh].join('、'))}</span>`:''}</div>`;
     if(!hits.length){
-      html+=`<div class="notfound">✓ 依目前輸入之條件，此藥無 Beers Criteria 警示。No criteria triggered for the entered patient profile.</div>`;
+      html+=`<div class="notfound">✓ 依目前輸入之條件，此藥無所選準則（${esc(activeSrcLabel())}）警示。No criteria triggered for the entered patient profile.</div>`;
     }else{
       html+=hits.map(h=>card(h.c,h.note?`<span class="condbadge" style="background:var(--renal-bg);color:var(--renal)">${esc(h.note)}</span>`:'')).join('');
     }
@@ -1655,9 +1686,11 @@ function buildQuickText(){
   L.push(` PIM 查詢：${d.en}${alias.length?'（'+alias.join('、')+'）':''}`);
   L.push('=================================================');
   L.push('【篩檢準則】'+activeSrcLabel());
-  if(!crits.length){
+  const ddis=SRC.ags?DDI.filter(r=>matchOne(d,r.A)||matchOne(d,r.B)):[];
+  const hasCns=SRC.ags&&isCns(d);
+  if(!crits.length&&!ddis.length&&!hasCns){
     L.push('→ 此藥未列入所選準則之 PIM 名單（不代表絕對安全，仍需臨床判斷）。');
-  }else{
+  }else if(crits.length){
     let idx=0;
     crits.forEach(c=>{
       idx++;
@@ -1671,16 +1704,14 @@ function buildQuickText(){
     });
   }
   if(SRC.ags){
-    const ddis=DDI.filter(r=>matchOne(d,r.A)||matchOne(d,r.B));
     if(ddis.length){
       L.push('【應避免併用之藥物】');
       ddis.forEach(r=>{
         const o=matchOne(d,r.A)?r.B:r.A;
-        const ol=o.d?o.d.map(k=>{const dd=DRUGS.find(x=>x.k===k);return dd?dd.en:k}).join('／'):(o.tags||[]).map(tagName).join('／');
-        L.push(`   ▪ 與 ${ol} 併用：${r.recZh}（${r.whyZh}）`);
+        L.push(`   ▪ 與 ${sideLabel(o)} 併用：${r.recZh}（${r.whyZh}）`);
       });
     }
-    if(CNS_TAGS.some(t=>hasTag(d,t)))L.push('※ 本品計入「同時使用 ≥3 種中樞神經作用藥物應避免」規則（跌倒、骨折風險）。');
+    if(hasCns)L.push('※ 本品計入「同時使用 ≥3 種中樞神經作用藥物應避免」規則（跌倒、骨折風險）。');
   }
   L.push('-------------------------------------------------');
   L.push(`查詢時間：${stamp()}`);
